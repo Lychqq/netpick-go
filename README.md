@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-v2.svg" alt="netpick-go banner" width="100%"/>
+<img src="./assets/banner-v3.svg" alt="netpick-go banner" width="100%"/>
 
 **Single-binary Go MCP server for web extraction, batch crawling, and smart noise filtering.**
 
