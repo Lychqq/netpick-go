@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090A0F"/>
+      <stop offset="50%" stop-color="#111522"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ADD8"/>
+      <stop offset="55%" stop-color="#00FFA3"/>
+      <stop offset="100%" stop-color="#FF5E3A"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E2638" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="220" rx="12" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="12" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Avant-garde geometric frame -->
+  <polygon points="24,24 140,24 120,44 24,44" fill="#00ADD8" opacity="0.85"/>
+  <polygon points="876,196 730,196 755,176 876,176" fill="#FF5E3A" opacity="0.85"/>
+  <line x1="24" y1="196" x2="260" y2="196" stroke="#00FFA3" stroke-width="2"/>
+  <line x1="640" y1="24" x2="876" y2="24" stroke="#00ADD8" stroke-width="2"/>
+  <circle cx="845" cy="52" r="14" fill="none" stroke="#FF5E3A" stroke-width="2"/>
+  <circle cx="845" cy="52" r="4" fill="#00FFA3"/>
+
+  <!-- ASCII / Monospace Avant-Garde Wordmark -->
+  <text x="54" y="96" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" fill="#00FFA3" letter-spacing="2" opacity="0.9">
+    [ 48MB RAM // ZERO DOCKER // SINGLE BINARY ]
+  </text>
+
+  <text x="52" y="148" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="56" font-weight="900" fill="url(#accent)" letter-spacing="-1">
+    NETPICK-GO
+  </text>
+
+  <text x="54" y="178" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14" fill="#9AA5B8" letter-spacing="1">
+    // web extraction :: batch crawling :: smart noise filtering
+  </text>
+
+  <!-- Right-side ASCII matrix accent -->
+  <text x="640" y="92" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#00ADD8" opacity="0.75">01 ──► searxng / ddg / brave</text>
+  <text x="640" y="114" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#00FFA3" opacity="0.75">02 ──► pickExcerpt(objective)</text>
+  <text x="640" y="136" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#FF5E3A" opacity="0.75">03 ──► batch_extract(15 urls)</text>
+  <text x="640" y="158" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#E2E8F0" opacity="0.65">04 ──► 12 MCP tools ready</text>
+</svg>

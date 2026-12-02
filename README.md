@@ -1,12 +1,6 @@
 <div align="center">
 
-```text
-  _   _      _   ____  _      _       ____       
- | \ | | ___| |_|  _ \(_) ___| | __  / ___| ___  
- |  \| |/ _ \ __| |_) | |/ __| |/ / | |  _ / _ \ 
- | |\  |  __/ |_|  __/| | (__|   <  | |_| | (_) |
- |_| \_|\___|\__|_|   |_|\___|_|\_\  \____|\___/ 
-```
+<img src="./assets/banner.svg" alt="netpick-go banner" width="100%"/>
 
 **Single-binary Go MCP server for web extraction, batch crawling, and smart noise filtering.**
 
